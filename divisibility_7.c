@@ -6,10 +6,11 @@ void main()
     scanf("%d", &num);
     if (num % 7 == 0)
     {
-        printf("enter is divisible by 7");
+        printf("number is divisible by 7");
     }
     else
     {
-        printf("enter is not divisible by 7");
+        printf("number is not divisible by 7");
     }
 }
+
